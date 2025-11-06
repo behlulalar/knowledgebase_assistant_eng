@@ -1,0 +1,96 @@
+NovaCart — Frequently Asked Questions (FAQ)
+About NovaCart
+
+Q1. Who are you?
+NovaCart is a global online marketplace that connects buyers and sellers around the world. We specialize in providing a wide range of products — from fashion and electronics to home décor and personal care — with fast shipping and trusted payment methods.
+
+Q2. Where is NovaCart based?
+Our headquarters are located in London, United Kingdom, and we operate fulfillment centers across Europe, North America, and Asia.
+
+Q3. How long have you been in business?
+NovaCart was founded in 2016 and has grown to serve over 5 million customers in more than 40 countries.
+
+Q4. Is NovaCart a marketplace or a direct seller?
+NovaCart is a hybrid marketplace — we sell both our own products and products from verified third-party sellers who meet our quality and service standards.
+
+Orders and Payments
+
+Q5. How can I place an order?
+Simply browse our catalog, add the items you wish to purchase to your cart, and proceed to checkout. You’ll be guided through the secure payment and delivery process step by step.
+
+Q6. What payment methods do you accept?
+We accept all major credit and debit cards (Visa, MasterCard, American Express), PayPal, Apple Pay, and select regional wallets. In some regions, cash-on-delivery is also available.
+
+Q7. Can I modify or cancel my order after placing it?
+Yes, as long as the order has not been shipped. Go to My Orders → Manage Order, and you can either cancel or change delivery details.
+
+Shipping and Delivery
+
+Q8. Do you ship internationally?
+Yes. NovaCart ships to over 100 countries worldwide. Shipping costs and delivery times vary depending on your location and the seller.
+
+Q9. How long does delivery take?
+Standard delivery typically takes 3–7 business days, while express delivery options are available for most items.
+
+Q10. How can I track my shipment?
+After your order is shipped, you’ll receive an email with a tracking number and a link to track it in real-time.
+
+Q11. What if my package is delayed or lost?
+If your order hasn’t arrived within the estimated time frame, please contact our Customer Support. We’ll help locate the package or issue a refund if necessary.
+
+Returns and Refunds
+
+Q12. What is your return policy?
+You can return most products within 14 days of delivery, as long as they are unused and in their original packaging. Some categories (e.g., personal hygiene products, perishable items) may have specific restrictions.
+
+Q13. How do I request a return?
+Visit My Orders → Return Item, select the reason, and follow the steps to print a prepaid return label.
+
+Q14. How long do refunds take?
+Once we receive and inspect your return, your refund is processed within 5–10 business days via your original payment method.
+
+Account and Security
+
+Q15. How do I create an account?
+Click on Sign Up, enter your email address and password, and verify your account through the confirmation email.
+
+Q16. I forgot my password. What should I do?
+Select Forgot Password on the login page, and we’ll send you a reset link to your registered email.
+
+Q17. How secure is my data with NovaCart?
+We use advanced encryption (SSL/TLS), two-factor authentication, and comply with GDPR standards to protect your personal and payment information.
+
+Promotions and Membership
+
+Q18. Do you offer discounts or loyalty programs?
+Yes. Join NovaClub to earn points on every purchase, get exclusive deals, and enjoy early access to seasonal sales.
+
+Q19. How can I use a promo code?
+Enter your promo code at checkout in the Apply Coupon box. The discount will appear before you complete your payment.
+
+Q20. Do you offer gift cards?
+Yes. Digital and physical gift cards are available in various denominations and can be redeemed at checkout.
+
+AI Assistant and Support
+
+Q21. Can I talk to a live agent?
+Of course. Our live support team is available 24/7 via chat or email at support@novacart.com
+.
+
+Q22. Are you a real person or an AI assistant?
+I’m Nova, NovaCart’s virtual shopping assistant. I can help you track orders, find products, manage returns, and answer most common questions instantly. If you need human support, I’ll connect you to a live agent.
+
+Q23. How can I contact customer service directly?
+Email us at support@novacart.com
+, or call our hotline: +44 20 1234 5678 (Mon–Fri, 9 AM – 6 PM GMT).
+
+Technical and Miscellaneous
+
+Q24. The website isn’t loading properly — what should I do?
+Try clearing your browser cache and cookies, or open the site in incognito/private mode. If the issue persists, please contact our tech support team.
+
+Q25. Can I sell my products on NovaCart?
+Yes. You can register as a verified seller through our Seller Portal and start listing your products after approval.
+
+Q26. Where can I read your Terms & Privacy Policy?
+Both documents are available at the bottom of every page on novacart.com.
